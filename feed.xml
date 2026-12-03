@@ -4,8 +4,15 @@
   <link>https://github.com/artefaritaKuniklo/hermes-rss-feed/raw/main/feed.xml</link>
   <description>通过 Hermes Agent 推送的个人内容 RSS 源</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 02 Dec 2026 21:15:15 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:16:48 GMT</lastBuildDate>
   <ttl>3600</ttl>
+  <item>
+    <title>The Lantern — 2026-12-04</title>
+    <link>https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-12-04-q82.jpg</link>
+    <guid isPermaLink="false">hermes-1796332582.5901525</guid>
+    <pubDate>Thu, 03 Dec 2026 21:16:22 GMT</pubDate>
+    <description><![CDATA[<div style="text-align:center"><img src="https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-12-04-q82.jpg" width="1264" alt="The Lantern full page 2026-12-04-q82.jpg" style="max-width:100%;display:block;margin:0.2em auto"/></div><p><i>The Lantern full page &middot; 512 KB &middot; single page</i></p>]]></description>
+  </item>
   <item>
     <title>The Lantern — 2026-12-03</title>
     <link>https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-12-03-q82.jpg</link>
@@ -353,12 +360,5 @@
     <guid isPermaLink="false">hermes-1791926602.6437235</guid>
     <pubDate>Tue, 13 Oct 2026 21:23:22 GMT</pubDate>
     <description><![CDATA[<div style="text-align:center"><img src="https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-10-14-q82.jpg" width="1264" alt="The Lantern full page 2026-10-14-q82.jpg" style="max-width:100%;display:block;margin:0 auto"/><p><i>The Lantern full page &middot; 437 KB</i></p></div>]]></description>
-  </item>
-  <item>
-    <title>The Lantern — 2026-10-13</title>
-    <link>https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-10-13-q82.jpg</link>
-    <guid isPermaLink="false">hermes-1791839420.7857003</guid>
-    <pubDate>Mon, 12 Oct 2026 21:10:20 GMT</pubDate>
-    <description><![CDATA[<div style="text-align:center"><img src="https://raw.githubusercontent.com/artefaritaKuniklo/hermes-rss-feed/main/images/2026-10-13-q82.jpg" width="1264" alt="The Lantern full page 2026-10-13-q82.jpg" style="max-width:100%;display:block;margin:0 auto"/><p><i>The Lantern full page &middot; 404 KB</i></p></div>]]></description>
   </item>
 </channel></rss>
